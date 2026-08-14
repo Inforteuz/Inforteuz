@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,24,30&height=230&section=header&text=Oyatillo%20|%20Web%20Dev%20%26%20Cyber%20Security&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Web%20Architecture%20%E2%80%A2%20Cyber%20Security%20%E2%80%A2%20Reverse%20Engineering&descAlignY=60&descAlign=50" width="100%" alt="Oyatillo banner" />
+<img src="./banner.svg" width="100%" alt="Oyatillo banner" onerror="this.src='https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=0,2,24,30&amp;height=230&amp;section=header&amp;text=Oyatillo%20%7C%20Web%20Dev%20%26%20Cyber%20Security&amp;fontSize=32&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=38&amp;desc=Web%20Architecture%20%E2%80%A2%20Cyber%20Security%20%E2%80%A2%20Reverse%20Engineering&amp;descAlignY=60&amp;descAlign=50'" />
 
 <!-- Animated Typing Text -->
 <a href="https://inforte.uz">
@@ -160,7 +160,7 @@ Falsafa: "Xavfsizlik — bu alohida modul emas, balki butun tizim poydevoridir."
 <br />
 
 <!-- Footer Animated Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,24,30&height=120&section=footer" width="100%" alt="Oyatillo footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=0,2,24,30&amp;height=120&amp;section=footer" width="100%" alt="Oyatillo footer" />
 
 <p align="center">
   <i>Oyatillo tomonidan yaratilgan.</i>

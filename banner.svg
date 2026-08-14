@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="100%">
+  <defs>
+    <!-- Background & Glowing Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+    
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#00c6ff" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#7928ca" stop-opacity="0.8" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.6; transform: scale(1); }
+      50% { opacity: 0.9; transform: scale(1.02); }
+    }
+    @keyframes scanline {
+      0% { transform: translateY(-100px); opacity: 0; }
+      50% { opacity: 0.5; }
+      100% { transform: translateY(300px); opacity: 0; }
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(0); }
+      50% { transform: translateX(-30px); }
+      100% { transform: translateX(0); }
+    }
+    .glowing-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+      letter-spacing: 2px;
+      fill: url(#neonGrad);
+      filter: url(#softGlow);
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', sans-serif;
+      font-weight: 500;
+      font-size: 19px;
+      letter-spacing: 4px;
+      fill: #94a3b8;
+    }
+    .badge-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 1px;
+      fill: #00f2fe;
+    }
+    .wave-shape {
+      animation: waveMove 8s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Base Card Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="280" rx="16" fill="url(#cyberGrid)" />
+
+  <!-- Glowing Corner Borders -->
+  <path d="M 16 60 L 16 16 L 60 16" fill="none" stroke="#00f2fe" stroke-width="2.5" opacity="0.8" />
+  <path d="M 1140 16 L 1184 16 L 1184 60" fill="none" stroke="#00f2fe" stroke-width="2.5" opacity="0.8" />
+  <path d="M 16 220 L 16 264 L 60 264" fill="none" stroke="#00f2fe" stroke-width="2.5" opacity="0.8" />
+  <path d="M 1140 264 L 1184 264 L 1184 220" fill="none" stroke="#00f2fe" stroke-width="2.5" opacity="0.8" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="200" cy="80" r="120" fill="#00f2fe" opacity="0.08" filter="url(#glow)" />
+  <circle cx="1000" cy="180" r="140" fill="#7928ca" opacity="0.1" filter="url(#glow)" />
+
+  <!-- Center Content -->
+  <!-- Top Category Pill -->
+  <g transform="translate(485, 38)">
+    <rect x="0" y="0" width="230" height="30" rx="15" fill="#0f172a" stroke="#00f2fe" stroke-width="1.2" opacity="0.9" />
+    <circle cx="16" cy="15" r="4" fill="#00f2fe" />
+    <text x="30" y="20" class="badge-text">SECURITY &amp; WEB ARCH</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="128" text-anchor="middle" class="glowing-title">OYATILLO</text>
+
+  <!-- Decorative Separator Lines -->
+  <line x1="420" y1="150" x2="780" y2="150" stroke="url(#accentGrad)" stroke-width="2" stroke-linecap="round" />
+  <circle cx="600" cy="150" r="4" fill="#00f2fe" filter="url(#softGlow)" />
+
+  <!-- Subtitle -->
+  <text x="600" y="190" text-anchor="middle" class="subtitle">WEB DEVELOPMENT • CYBER SECURITY • REVERSE ENGINEERING</text>
+
+  <!-- Bottom Animated Tech Wave -->
+  <g class="wave-shape" opacity="0.6">
+    <path d="M 0 255 Q 300 235, 600 255 T 1200 255 L 1200 280 L 0 280 Z" fill="url(#accentGrad)" opacity="0.3" />
+    <path d="M 0 265 Q 300 248, 600 265 T 1200 265 L 1200 280 L 0 280 Z" fill="url(#neonGrad)" opacity="0.5" />
+  </g>
+</svg>
